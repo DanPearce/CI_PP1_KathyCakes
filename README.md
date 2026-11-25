@@ -488,6 +488,11 @@ Result
 
 
 ## Deployment
+
+### Live site
+
+The live site is at <https://kathycakes.danielpearce.co.uk/>. Every pull request is checked automatically to make sure each page has a title and every local link, image and stylesheet exists.
+
 This website was deployed using GitHub Pages by using the following steps:
 1. I went to GitHub.com and from the left-hand side I clicked on this repository.
 2. I navigated to the Settings section.
